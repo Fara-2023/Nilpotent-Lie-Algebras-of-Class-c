@@ -1,0 +1,7 @@
+# Archive provenance and verification
+
+The full recorded paper run used GAP 4.16.1, LieAlgDB 2.3.1, and Sophus 1.27. Its common GAP source SHA-256 is `20ef9c8323beda1b47a43c7998395f4522b51ba9e809d5641e3501711fb2ee60`.
+
+The original archive and all 802 listed checksums were verified before preparing this public copy. Original archive SHA-256: `a57df5dfc75ded81d7c78fc341b1a8c6f62f5ad53914f94926aedca5a6ed2d46`. The public copy omits 9 notebook checkpoint files and removes a machine-specific executable path from `environment.json` and `run_settings.json`. All scientific CSV/JSON result tables, common GAP code, individual job programs, configurations, validation metadata, and result logs are otherwise byte-for-byte unchanged. The public archive has 793 manifest entries; `results/SHA256SUMS.txt` refers to these entries relative to its internal `LieClass_runs/` directory. Original per-job signatures remain unchanged as historical identifiers.
+
+The recorded executed notebook retains its original numerical results; descriptive text and output labels clarify historical comparisons, and local paths are removed. The runnable notebook uses the same GAP source, updated paper references, and a small default profile. Its full paper profile remains available. No GAP jobs were rerun during packaging. The offline verifier checks archive integrity, job files, recorded values and the explicit GF(2) maps.

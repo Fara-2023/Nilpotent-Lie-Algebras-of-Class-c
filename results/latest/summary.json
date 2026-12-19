@@ -1,0 +1,53 @@
+{
+  "run": "paper",
+  "stages": [
+    "models",
+    "witness",
+    "census",
+    "higher"
+  ],
+  "gap_version": "4.16.1",
+  "gap_packages": {
+    "liealgdb": "2.3.1",
+    "sophus": "1.27"
+  },
+  "gap_library_sha256": "20ef9c8323beda1b47a43c7998395f4522b51ba9e809d5641e3501711fb2ee60",
+  "planned_jobs": 192,
+  "validated_jobs": 192,
+  "all_jobs_validated": true,
+  "rows": {
+    "models": 2260,
+    "series": 2260,
+    "factors": 75,
+    "counts": 155,
+    "witnesses": 1390,
+    "catalogue": 29,
+    "catalogue_candidates": 177,
+    "catalogue_matches": 177,
+    "catalogue_invariants": 177,
+    "catalogue_scan": 29,
+    "isomorphism_methods": 29,
+    "higher_epicenters": 561,
+    "higher_scan": 29,
+    "catalogue_factors": 120,
+    "map8": 108,
+    "visit_p2_n8": 1831
+  },
+  "higher_levels_unresolved": 0,
+  "direct_vs_sparse": {
+    "rows": 561,
+    "agree": 561,
+    "disagree": 0,
+    "direct_unresolved": 0
+  },
+  "ordinary_vs_higher_t1": {
+    "rows": 177,
+    "disagree": 0
+  },
+  "notes": [
+    "Constructed sample counts are not exhaustive catalogue counts.",
+    "Only validated jobs contribute to the tables.",
+    "Characteristic 0 means Q.",
+    "No finite computation proves the theorems over arbitrary fields."
+  ]
+}

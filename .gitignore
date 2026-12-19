@@ -1,0 +1,12 @@
+# Python and notebook artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+# Local computational outputs (recorded results are under results/)
+LieClass_runs/
+LieClass_runs_results.zip
+!results/LieClass_runs_results.zip
+.DS_Store
+Thumbs.db

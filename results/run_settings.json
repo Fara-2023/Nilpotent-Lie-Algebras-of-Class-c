@@ -1,0 +1,27 @@
+{
+  "RUN": "paper",
+  "STAGES": [
+    "models",
+    "witness",
+    "census",
+    "higher"
+  ],
+  "SOPHUS_CENSUS_CHECK": {
+    "2": 6,
+    "3": 5
+  },
+  "NONSTANDARD": true,
+  "MAX_COVER_DIM": 120,
+  "TARGET_COVER_DIM": 1024,
+  "overrides": {
+    "P": null,
+    "C": null,
+    "kmax": null,
+    "hmax": null,
+    "T": null
+  },
+  "command": [
+    "gap",
+    "-q"
+  ]
+}
